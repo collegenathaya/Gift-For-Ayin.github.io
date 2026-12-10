@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#e6d8ff">
+<title>For Ayin — Happy Birthday & Congrats!</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap');
+:root{
+  --lav:#E6D8FF;--lilac:#F4EEFF;--peri:#DCD6F7;--orchid:#C49FFF;
+  --plum:#3B2854;--ink:#59466f;--muted:#88799c;--white:rgba(255,255,255,.72);
+  --gold:#f4d58b;--shadow:0 18px 55px rgba(77,48,112,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--plum);font-family:'Poppins',system-ui,sans-serif;background:linear-gradient(135deg,#f8f2ff 0%,#e8dcff 42%,#dcd6f7 100%);overflow-x:hidden}
+button{font:inherit}
+.ambient{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-2}
+.orb{position:absolute;border-radius:50%;filter:blur(3px);opacity:.48;animation:drift 17s ease-in-out infinite alternate}
+.orb.one{width:360px;height:360px;background:#fff;top:-110px;left:-100px}
+.orb.two{width:420px;height:420px;background:#c49fff;right:-160px;top:25%;animation-delay:-5s}
+.orb.three{width:300px;height:300px;background:#fff0cf;left:22%;bottom:-160px;animation-delay:-8s}
+@keyframes drift{to{transform:translate(35px,-25px) scale(1.08)}}
+.sparkle{position:absolute;color:white;opacity:.75;animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{transform:scale(.7) rotate(0);opacity:.25}50%{transform:scale(1.2) rotate(35deg);opacity:.95}}
+.top-actions{position:fixed;right:18px;top:16px;z-index:30;display:flex;gap:9px}
+.pill-btn{border:1px solid rgba(255,255,255,.8);background:rgba(255,255,255,.55);backdrop-filter:blur(14px);color:var(--plum);border-radius:999px;padding:10px 15px;box-shadow:0 6px 22px #654a8714;cursor:pointer;font-size:.82rem;transition:.25s}
+.pill-btn:hover{transform:translateY(-2px);background:white}
+#musicIcon{font-size:1rem;margin-right:5px}
+main{width:min(1040px,92vw);margin:0 auto;padding:92px 0 55px}
+.nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:0 auto 28px;padding:8px;background:rgba(255,255,255,.42);border:1px solid #ffffffa8;border-radius:999px;width:max-content;max-width:100%;backdrop-filter:blur(16px);box-shadow:0 10px 35px #59407812}
+.nav button{border:0;background:transparent;color:#77658d;padding:10px 15px;border-radius:999px;cursor:pointer;font-size:.82rem;transition:.25s}
+.nav button.active,.nav button:hover{background:#fff;color:var(--plum);box-shadow:0 4px 15px #5d43831c}
+.panel{display:none;animation:appear .55s ease both}
+.panel.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:none}}
+.glass{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.82);backdrop-filter:blur(18px);box-shadow:var(--shadow);border-radius:28px}
+.hero{text-align:center;padding:50px 30px 42px;position:relative;overflow:hidden}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.7rem;color:#9276b2;font-weight:600}
+h1,h2,h3{font-family:'Fredoka','Poppins',sans-serif;margin:0;color:var(--plum)}
+h1{font-size:clamp(2.8rem,8vw,5.4rem);line-height:1.02;margin:13px 0}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin:10px 0 12px}
+h3{font-size:1.45rem}
+.subtitle{max-width:650px;margin:0 auto;color:var(--ink);line-height:1.8}
+.hero-stars{font-size:1.5rem;letter-spacing:12px;color:#b18cdb;margin-bottom:14px}
+.dual-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px;text-align:left}
+.milestone{padding:23px;position:relative;overflow:hidden;min-height:178px}
+.milestone:after{content:'';position:absolute;right:18px;bottom:0;font-size:5rem;color:#c49fff22}
+.milestone .emoji{font-size:1.7rem}
+.milestone h3{margin:9px 0 5px}
+.milestone p{margin:0;color:var(--ink);font-size:.9rem;line-height:1.65}
+.badges{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:26px 0 4px}
+.badge{border:1px solid #fff;background:#ffffff80;color:#654d81;padding:10px 15px;border-radius:999px;cursor:pointer;transition:.25s;font-size:.82rem}
+.badge:hover{background:#fff;transform:translateY(-3px);box-shadow:0 8px 18px #5d43831a}
+.badge-note{min-height:45px;margin:14px auto 0;max-width:550px;color:#725b8c;font-size:.9rem;line-height:1.6}
+.section-head{text-align:center;margin:5px auto 25px;max-width:670px}
+.section-head p{color:var(--ink);line-height:1.75;margin:0}
+.timeline{max-width:750px;margin:0 auto;padding:10px 0 10px 24px;position:relative}
+.timeline:before{content:'';position:absolute;left:10px;top:18px;bottom:18px;width:2px;background:linear-gradient(var(--orchid),#f2d9a0)}
+.time-item{position:relative;margin:0 0 16px;padding:20px 23px}
+.time-item:before{content:'';position:absolute;left:-21px;top:25px;width:12px;height:12px;border-radius:50%;background:#fff;border:4px solid var(--orchid);box-shadow:0 0 0 4px #c49fff28}
+.time-item small{color:#987db6;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.68rem}
+.time-item h3{margin:5px 0}
+.time-item p{margin:0;color:var(--ink);line-height:1.75;font-size:.91rem}
+.thanks{max-width:750px;margin:20px auto 0;padding:25px 28px;text-align:center;line-height:1.85;color:var(--ink)}
+.deck-wrap{max-width:760px;margin:0 auto}
+.deck{min-height:300px;position:relative;perspective:1200px}
+.flip-card{position:absolute;inset:0;cursor:pointer;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.75,.2,1)}
+.flip-card.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:30px;border:1px solid white;background:linear-gradient(145deg,#fffC,#f4eeffe8);box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px}
+.face.back{transform:rotateY(180deg);background:linear-gradient(145deg,#f5edff,#fff)}
+.face .big{font-size:3rem;margin-bottom:12px}
+.face h3{font-size:1.8rem;margin-bottom:10px}
+.face p{max-width:510px;color:var(--ink);line-height:1.8;margin:0}
+.deck-controls{display:flex;justify-content:center;align-items:center;gap:16px;margin:20px auto 0;padding:0 8px;min-height:48px}
+.round-btn{flex:0 0 44px;width:44px;height:44px;min-width:44px;min-height:44px;display:grid;place-items:center;padding:0;line-height:1;border-radius:50%;border:1px solid white;background:#ffffffa8;color:var(--plum);cursor:pointer;font-size:1.1rem}
+.counter{display:inline-flex;align-items:center;justify-content:center;font-size:.82rem;line-height:1.4;color:#806b99;min-width:58px;text-align:center;white-space:nowrap}
+.hint{text-align:center;color:#8b79a0;font-size:.78rem;line-height:1.6;margin:12px 0 0;padding:0 8px 14px}
+.deck-wrap{max-width:760px;margin:0 auto;padding-bottom:8px}
+.journey-card{padding:30px;max-width:780px;margin:0 auto}
+.progress-track{height:9px;border-radius:99px;background:#e8def7;overflow:hidden;margin:20px 0 9px}
+.progress-fill{height:100%;width:50%;background:linear-gradient(90deg,#c49fff,#f0d48b);border-radius:99px;transition:width .5s}
+.progress-label{display:flex;justify-content:space-between;color:#907ca6;font-size:.75rem}
+.milestone-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}
+.mini-step{padding:16px 12px;border-radius:18px;background:#fff9;border:1px solid white;text-align:center;cursor:pointer;transition:.25s;color:var(--ink);font-size:.8rem}
+.mini-step:hover,.mini-step.selected{background:#fff;transform:translateY(-3px);box-shadow:0 8px 20px #5d438318}
+.mini-step span{display:block;font-size:1.5rem;margin-bottom:7px}
+.cheer-note{min-height:60px;margin-top:18px;text-align:center;color:#725b8c;line-height:1.7}
+.closing{max-width:780px;margin:0 auto;padding:38px;text-align:center;position:relative;overflow:hidden}
+.closing .letter{font-size:1.05rem;line-height:2;color:var(--ink);text-align:left;margin:25px auto;max-width:620px;white-space:pre-line}
+.signature{font-family:'Fredoka',sans-serif;font-size:1.7rem;color:#8d6ab2}
+.action-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.primary{border:0;border-radius:999px;padding:13px 20px;background:linear-gradient(120deg,#b991e8,#d8c8f7);color:#38254e;font-weight:600;cursor:pointer;box-shadow:0 8px 20px #8f6ab533;transition:.25s}
+.primary:hover{transform:translateY(-3px);box-shadow:0 12px 24px #8f6ab544}
+.secondary{border:1px solid #d7c7ed;border-radius:999px;padding:12px 18px;background:#ffffff9c;color:#654d81;cursor:pointer}
+.footer{text-align:center;color:#927fa6;font-size:.72rem;margin:28px 0 0}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#3b2854;color:white;padding:12px 18px;border-radius:999px;font-size:.82rem;z-index:80;transition:.3s;box-shadow:0 8px 25px #2b173c44}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* Envelope opening screen */
+.intro{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:22px;background:linear-gradient(135deg,#f8f2ff,#e6d8ff 55%,#dcd6f7);transition:opacity .8s,visibility .8s}
+.intro.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.envelope-area{text-align:center;max-width:530px;width:100%}
+.envelope-area h2{font-size:clamp(1.8rem,5vw,2.7rem)}
+.envelope-area p{color:#77658d;line-height:1.7}
+.envelope{width:min(340px,82vw);height:220px;margin:35px auto 25px;position:relative;cursor:pointer;perspective:1000px;filter:drop-shadow(0 20px 25px #6d4c8a25);transition:transform .3s}
+.envelope:hover{transform:translateY(-5px) rotate(-1deg)}
+.env-back{position:absolute;inset:0;background:#cdb7ee;border-radius:13px}
+.env-paper{position:absolute;left:8%;top:8%;width:84%;height:82%;background:#fffafc;border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#75598f;font-family:'Fredoka';font-size:1.15rem;transition:transform .8s .2s}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#e4d5fb,#c7adee);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);border-radius:0 0 13px 13px}
+.env-flap{position:absolute;inset:0;background:linear-gradient(145deg,#f0e7ff,#d5c1f4);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .8s;z-index:3}
+.seal{position:absolute;z-index:4;left:50%;top:49%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e7cfff,#a87cce);display:grid;place-items:center;color:white;font-size:1.7rem;box-shadow:0 5px 14px #76509b55;transition:.4s}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}
+.envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.2)}
+.envelope.open .env-paper{transform:translateY(-100px) scale(1.05);z-index:2}
+.envelope.open .env-front{z-index:1}
+.open-hint{font-size:.8rem!important;letter-spacing:.08em;text-transform:uppercase;color:#987db6!important}
+.confetti{position:fixed;z-index:100;top:-15px;width:9px;height:13px;pointer-events:none;animation:fall var(--dur) linear forwards;opacity:.95}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(800deg);opacity:.15}}
+@media(max-width:650px){
+ main{padding-top:85px}.nav{border-radius:22px;gap:3px}.nav button{padding:9px 10px;font-size:.72rem}
+ .dual-grid{grid-template-columns:1fr}.hero{padding:38px 20px}.milestone-list{grid-template-columns:1fr}
+ .closing{padding:28px 21px}.timeline{padding-left:22px}.face{padding:25px 20px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true">
+  <div class="orb one"></div><div class="orb two"></div><div class="orb three"></div>
+  <span class="sparkle" style="top:16%;left:14%"></span><span class="sparkle" style="top:28%;right:17%;animation-delay:-1s"></span>
+  <span class="sparkle" style="top:70%;left:8%;animation-delay:-2s"></span><span class="sparkle" style="bottom:13%;right:12%;animation-delay:-3s"></span>
+  <span class="sparkle" style="top:52%;left:48%;animation-delay:-1.5s">·</span>
+</div>
+
+<div class="top-actions">
+  <button class="pill-btn" id="musicBtn" aria-label="Putar atau jeda musik"><span id="musicIcon"></span><span id="musicText">Play melody</span></button>
+</div>
+
+<section class="intro" id="intro">
+  <div class="envelope-area">
+    <div class="eyebrow">a little something, made with love</div>
+    <h2>For Ayin </h2>
+    <p>Happy Birthday & a little celebration for your big win.</p>
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka amplop hadiah">
+      <div class="env-back"></div>
+      <div class="env-paper">For Ayin —<br>Happy Birthday &<br>Congrats, Mawapres! </div>
+      <div class="env-flap"></div><div class="env-front"></div><div class="seal"></div>
+    </div>
+    <p class="open-hint">tap the envelope to open your little surprise</p>
+  </div>
+</section>
+
+<main id="main">
+  <nav class="nav" aria-label="Navigasi hadiah">
+    <button class="active" data-tab="celebrate"> Selebrasi</button>
+    <button data-tab="story">Our story</button>
+    <button data-tab="reasons">Teeny something</button>
+    <button data-tab="journey">Road to Univ</button>
+    <button data-tab="wish">Birthday wish</button>
+  </nav>
+
+  <section class="panel active" id="celebrate">
+    <div class="hero glass">
+      <div class="hero-stars">  </div>
+      <div class="eyebrow">today is all about you</div>
+      <h1>Happy Birthday,<br>Ayin!</h1>
+      <p class="subtitle">Satu hari, dua alasan untuk dirayakan. Semoga hari ini jadi pengingat kecil bahwa ada banyak hal baik yang sudah kamu usahakan, dan banyak hal baik lain yang sedang menunggumu.</p>
+      <div class="dual-grid">
+        <article class="milestone glass">
+          <h3>Another trip around the sun</h3>
+          <p>Semoga bertambah usia berarti bertambah ruang untuk tumbuh, mencoba, dan menikmati hal-hal kecil yang bikin kamu bahagia.</p>
+        </article>
+        <article class="milestone glass">
+          <h3>Official Mawapres Shoutout!</h3>
+          <p>Selamat atas pencapaian sebagai Mawapres FMIPA UNJ. You worked for this, and you truly deserve it.</p>
+        </article>
+      </div>
+      <div class="eyebrow" style="margin-top:28px">little reminders about you</div>
+      <div class="badges">
+        <button class="badge" data-note="Punya kepala yang penuh ide, sekaligus hati yang tetap hangat. Kombinasi yang nggak semua orang punya."> Brain & Heart</button>
+        <button class="badge" data-note="Kamu punya caramu sendiri untuk bersinar. Nggak harus selalu paling ramai untuk tetap punya impact."> Main Character Energy</button>
+        <button class="badge" data-note="A really something, and a lovely one. Senang ternyata obrolan random bisa membawa orang sehangat kamu."> A Really Something</button>
+        <button class="badge" data-note="Semoga langkahmu terus membawa pengaruh baik, tanpa kehilangan versi diri yang paling kamu suka."> Future Inspiring Leader</button>
+      </div>
+      <div class="badge-note" id="badgeNote">Klik salah satu little reminder di atas. Ada catatan kecil buat kamu </div>
+      <div class="action-row"><button class="primary" data-go="story">See how it started →</button></div>
+    </div>
+  </section>
+
+  <section class="panel" id="story">
+    <div class="section-head">
+      <div class="eyebrow">a small beginning, a lovely connection</div>
+      <h2>From X to Special</h2>
+      <p>Lucu juga ya, kadang pertemanan bisa dimulai dari satu timeline dan obrolan yang kelihatannya sederhana.</p>
+    </div>
+    <div class="timeline">
+      <article class="time-item glass"><small>the first hello</small><h3>Just another mutual on X</h3><p>Awalnya kita kenal lewat X, beberapa bulan lalu. Berawal dari saling nanya-nanya soal KPM, tanpa tahu kalau obrolan itu bakal jadi awal dari pertemanan kecil yang menyenangkan.</p></article>
+      <article class="time-item glass"><small>then, the conversations</small><h3>KPM unlocked a lot</h3><p>Aku masih inget betapa berharganya informasi yang kamu kasih. Banyak hal tentang pengalaman kuliah yang rasanya jadi kebuka buat aku. Dari situ, muncul makin banyak keinginan untuk belajar, mencoba, dan mengenal KPM lebih jauh.</p></article>
+      <article class="time-item glass"><small>somewhere along the way</small><h3>A really something</h3><p>Walaupun kita terbilang baru kenal, kamu jadi salah satu sosok yang hangat dan suportif. Ada energi positif dari cara kamu hadir dan merespons obrolan. It means more than you might think.</p></article>
+    </div>
+    <div class="thanks glass">“Thank you for sharing what you know, for being kind, and for making a small corner of my college journey feel a little more exciting.”<br><strong>— Natha</strong></div>
+    <div class="action-row"><button class="primary" data-go="reasons">A few things I appreciate →</button></div>
+  </section>
+
+  <section class="panel" id="reasons">
+    <div class="section-head">
+      <div class="eyebrow">little things, big appreciation</div><h2>Why You're My Really Something</h2>
+      <p>Geser lewat tombol atau klik kartu untuk membaliknya. Nggak perlu alasan yang megah untuk mengapresiasi seseorang.</p>
+    </div>
+    <div class="deck-wrap">
+      <div class="deck">
+        <div class="flip-card" id="flipCard" role="button" tabindex="0" aria-label="Balik kartu apresiasi">
+          <div class="face front"><h3 id="cardTitle">Your warm energy</h3><p>Tap to turn this little card over.</p></div>
+          <div class="face back"><div class="eyebrow">a note from Natha</div><p id="cardText">Kamu punya energi yang hangat dan suportif. Bahkan dari pertemanan yang masih baru, hal itu bisa terasa.</p></div>
+        </div>
+      </div>
+      <div class="deck-controls"><button class="round-btn" id="prevCard" aria-label="Kartu sebelumnya">←</button><span class="counter" id="cardCounter">01 / 05</span><button class="round-btn" id="nextCard" aria-label="Kartu berikutnya">→</button></div>
+      <p class="hint">Tip: tap the card to flip it </p>
+    </div>
+    <div class="action-row"><button class="primary" data-go="journey">Celebrate your journey →</button></div>
+  </section>
+
+  <section class="panel" id="journey">
+    <div class="section-head"><div class="eyebrow">look how far you've come</div><h2>Road to Univ </h2><p>FMIPA was a milestone worth celebrating. And now, one more chapter is waiting for you.</p></div>
+    <div class="journey-card glass">
+      <div class="eyebrow">your mawapres journey</div>
+      <h3>From believing in yourself to inspiring others.</h3>
+      <p style="color:var(--ink);line-height:1.8">Aku tahu mungkin ada banyak keraguan yang sempat kamu hadapi. Tapi kamu tetap bangkit, tetap mencoba, dan pelan-pelan memberi kesempatan pada diri sendiri untuk percaya. Lihat, kamu sampai di sini. I'm genuinely proud of you.</p>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-label"><span>FMIPA UNJ </span><span>Road to University →</span></div>
+      <div class="milestone-list">
+        <button class="mini-step selected" data-cheer="You made it here. Jangan lupa memberi ruang untuk merayakan pencapaian yang sudah kamu raih.">FMIPA UNJ</button>
+        <button class="mini-step" data-cheer="Tarik napas, percaya sama persiapanmu, dan jalani satu tahap dalam satu waktu. You don't have to figure it all out at once.">Keep growing</button>
+        <button class="mini-step" data-cheer="Semoga langkahmu di tingkat universitas membawa cerita baik yang baru. All the best and the better, Ayin!">Road to Univ</button>
+      </div>
+      <div class="cheer-note" id="cheerNote">You made it here. Jangan lupa memberi ruang untuk merayakan pencapaian yang sudah kamu raih.</div>
+    </div>
+    <div class="action-row"><button class="primary" data-go="wish">One last little wish →</button></div>
+  </section>
+
+  <section class="panel" id="wish">
+    <div class="section-head"><div class="eyebrow">with love, from Natha</div><h2>A Birthday Wish for You</h2><p>A little note to keep, whenever you need a reminder.</p></div>
+    <div class="closing glass">
+      <div class="hero-stars">  </div>
+      <div class="letter">Happy birthday, Ayin!
+
+Semoga di usia yang baru ini, kamu selalu diberi kesehatan, ketenangan, kesempatan baik, dan orang-orang yang tulus di sekelilingmu. Semoga kamu tetap punya semangat untuk belajar dan mencoba banyak hal, tapi juga nggak lupa menikmati proses dan memberi jeda untuk diri sendiri.
+
+Sekali lagi, congratulations for becoming Mawapres FMIPA UNJ! Aku tahu mungkin perjalanan sampai titik ini nggak selalu mudah. Ada keraguan yang harus kamu hadapi, ada banyak hal yang perlu kamu yakinkan ke diri sendiri. And yet, you made it. Kamu layak mendapatkan pencapaian ini, Ayin. I'm so, so proud of you.
+
+Sekarang waktunya melangkah ke tahap berikutnya. Semoga semua persiapan dan usahamu untuk Mawapres tingkat universitas diberi kelancaran. Whatever the result may be, I hope you remember that this achievement is already something to be proud of.
+
+All the best and the better for you, always. Keep being you, keep growing, and keep shining in your own way.
+
+Thank you for being a really something in my college journey. </div>
+      <div class="signature">With love, Natha </div>
+      <div class="action-row">
+        <button class="primary" id="cheerBtn">Send a little cheer </button>
+        <button class="secondary" id="copyLong">Copy birthday note</button>
+        <button class="secondary" id="replayBtn">Replay envelope ↺</button>
+      </div>
+    </div>
+    <div class="footer">made with a little lavender, a lot of appreciation, and love </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const $$ = s => [...document.querySelectorAll(s)];
+  let currentTab = 'celebrate';
+  function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2300)}
+  function confetti(count=90){
+    const colors=['#c49fff','#e6d8ff','#f4eeff','#f4d58b','#ffffff','#b99add'];
+    for(let i=0;i<count;i++){
+      const el=document.createElement('i');el.className='confetti';
+      el.style.left=Math.random()*100+'vw';el.style.background=colors[Math.floor(Math.random()*colors.length)];
+      el.style.borderRadius=Math.random()>.5?'50%':'2px';el.style.setProperty('--dur',(3+Math.random()*3)+'s');
+      el.style.setProperty('--drift',(Math.random()*260-130)+'px');el.style.animationDelay=(Math.random()*.45)+'s';
+      document.body.appendChild(el);setTimeout(()=>el.remove(),6800);
+    }
+  }
+  function showTab(id){
+    currentTab=id;$$('.panel').forEach(p=>p.classList.toggle('active',p.id===id));
+    $$('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  $$('.nav button').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+  $$('[data-go]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.go)));
+  $$('.badge').forEach(b=>b.addEventListener('click',()=>{$('#badgeNote').textContent=b.dataset.note;confetti(18)}));
+
+  const envelope=$('#envelope');
+  function openEnvelope(){
+    if(envelope.classList.contains('open'))return;
+    envelope.classList.add('open');confetti(110);
+    setTimeout(()=>{$('#intro').classList.add('hidden');showTab('celebrate');},1050);
+  }
+  envelope.addEventListener('click',openEnvelope);
+  envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnvelope()}});
+
+  const cards=[
+    ['','Your warm energy','Kamu punya energi yang hangat dan suportif. Bahkan dari pertemanan yang masih baru, hal itu bisa terasa.'],
+    ['','The way you share','Informasi yang kamu bagikan soal KPM benar-benar membuka banyak hal buat aku. Sesederhana berbagi cerita, dampaknya bisa sejauh itu.'],
+    ['','A positive presence','Ada orang yang hadir sebentar tapi meninggalkan kesan baik. Kamu salah satunya. Obrolan sama kamu punya rasa yang menyenangkan.'],
+    ['','Braver than your doubts','Aku tahu kamu sempat punya banyak keraguan. Tapi kamu tetap bangkit dan memberi dirimu kesempatan untuk membuktikan kemampuanmu sendiri.'],
+    ['','A really something','Mungkin kita belum kenal selama itu, but I’m glad our paths crossed. Thank you for being a really something in this little college chapter.']
+  ];
+  let cardIndex=0;
+  function renderCard(){const c=cards[cardIndex];$('#cardEmoji').textContent=c[0];$('#cardTitle').textContent=c[1];$('#cardText').textContent=c[2];$('#cardCounter').textContent=String(cardIndex+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');$('#flipCard').classList.remove('flipped')}
+  function flip(){ $('#flipCard').classList.toggle('flipped') }
+  $('#flipCard').addEventListener('click',flip);
+  $('#flipCard').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
+  $('#prevCard').addEventListener('click',()=>{cardIndex=(cardIndex-1+cards.length)%cards.length;renderCard()});
+  $('#nextCard').addEventListener('click',()=>{cardIndex=(cardIndex+1)%cards.length;renderCard()});
+  $$('.mini-step').forEach(b=>b.addEventListener('click',()=>{$$('.mini-step').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');$('#cheerNote').textContent=b.dataset.cheer;$('#progressFill').style.width=b=== $$('.mini-step')[0]?'50%':b===$$('.mini-step')[1]?'72%':'100%';confetti(22)}));
+
+  // Soft music-box arrangement of the traditional Happy Birthday melody via Web Audio API.
+  let audioCtx=null,playing=false,sequenceTimer=null,noteIndex=0,master=null;
+  const melody=[
+    [392,.32],[392,.18],[440,.5],[392,.5],[523,.5],[494,.85],
+    [392,.32],[392,.18],[440,.5],[392,.5],[587,.5],[523,.85],
+    [392,.32],[392,.18],[784,.5],[659,.5],[523,.5],[494,.5],[440,.85],
+    [698,.32],[698,.18],[659,.5],[523,.5],[587,.5],[523,1.0]
+  ];
+  function playNote(freq,duration){
+    if(!audioCtx)return;
+    const now=audioCtx.currentTime;
+    const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+    const overtone=audioCtx.createOscillator(),og=audioCtx.createGain();
+    osc.type='sine';osc.frequency.value=freq;overtone.type='sine';overtone.frequency.value=freq*2.01;
+    gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.11,now+.025);gain.gain.exponentialRampToValueAtTime(.0001,now+duration*.92);
+    og.gain.setValueAtTime(.0001,now);og.gain.exponentialRampToValueAtTime(.022,now+.02);og.gain.exponentialRampToValueAtTime(.0001,now+duration*.55);
+    osc.connect(gain);gain.connect(master);overtone.connect(og);og.connect(master);
+    osc.start(now);overtone.start(now);osc.stop(now+duration);overtone.stop(now+duration*.6);
+  }
+  function scheduleMelody(){
+    if(!playing)return;
+    const [freq,dur]=melody[noteIndex];playNote(freq,dur*.92);
+    noteIndex=(noteIndex+1)%melody.length;
+    sequenceTimer=setTimeout(scheduleMelody,dur*650);
+  }
+  async function toggleMusic(){
+    if(!audioCtx){audioCtx=new (window.AudioContext||window.webkitAudioContext)();master=audioCtx.createGain();master.gain.value=.65;master.connect(audioCtx.destination)}
+    if(audioCtx.state==='suspended')await audioCtx.resume();
+    playing=!playing;
+    if(playing){$('#musicIcon').textContent='Ⅱ';$('#musicText').textContent='Pause melody';scheduleMelody()}
+    else{clearTimeout(sequenceTimer);$('#musicIcon').textContent='';$('#musicText').textContent='Play melody'}
+  }
+  $('#musicBtn').addEventListener('click',toggleMusic);
+
+  const longNote=$('#wish .letter').textContent.trim();
+  $('#copyLong').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(longNote);toast('Birthday note copied ')}catch(e){toast('Clipboard tidak tersedia di browser ini.')}});
+  $('#cheerBtn').addEventListener('click',()=>{confetti(150);toast('A little cheer for you, Ayin! ')});
+  $('#replayBtn').addEventListener('click',()=>{$('#intro').classList.remove('hidden');envelope.classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});});
+  renderCard();
+})();
+</script>
+</body>
+</html>
